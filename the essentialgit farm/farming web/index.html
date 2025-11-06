@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The EssentialGift Farms</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <h1>Essential<span>Gift</span></h1>
+        </div>
+        <div class="nav-links" id="navLinks">
+            <i class="fas fa-times" id="closeMenu"></i>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products">Products</a></li>
+               <!-- <li><a href="login.html" class="login-btn">Login</a></li>
+                <li><a href="signup.html" class="signup-btn">Sign Up</a></li> -->
+            </ul>
+        </div>
+       <!-- <div class="cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count">0</span>
+        </div> -->
+        <i class="fas fa-bars" id="openMenu"></i>
+    </nav>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <i class="fas fa-times close-cart"></i>
+        </div>
+        <div class="cart-items">
+            <!-- Cart items will be added here dynamically -->
+        </div>
+        <div class="cart-total">
+            <h3>Total: <span id="cart-total-price">₹0.00</span></h3>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="carousel-container">
+            <div class="carousel">
+                <div class="carousel-slide active">
+                    <img src="https://images.unsplash.com/photo-1544032103-937719dfe8cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Farmer in field">
+                    <div class="carousel-content">
+                        <h2>Building a Better Poultry Experience</h2>
+                        <p>We combine modern farming practices with care to produce healthy, quality birds</p>
+                        <a href="#categories" class="btn">Learn More</a>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1644217147349-4a3381dfbee5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Fresh vegetables">
+                    <div class="carousel-content">
+                        <h2>100% Organic & Fresh</h2>
+                        <p>Handpicked by farmers for quality assurance</p>
+                        <a href="#products" class="btn">Explore</a>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1541329444622-e85b1a8980df?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Rice fields">
+                    <div class="carousel-content">
+                        <h2>Premium Quality Grains</h2>
+                        <p>Wheat, rice, and more at wholesale prices</p>
+                        <a href="#products" class="btn">View Grains</a>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1630090374791-c9eb7bab3935?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Dairy products">
+                    <div class="carousel-content">
+                        <h2>Farm Fresh Dairy</h2>
+                        <p>Milk, cheese, and dairy products from local farms</p>
+                        <a href="#categories" class="btn">Shop Dairy</a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-btn prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="carousel-btn next"><i class="fas fa-chevron-right"></i></button>
+            <div class="carousel-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+                <span class="dot" data-slide="3"></span>
+                <!-- <span class="dot" data-slide="4"></span> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="section-title">
+            <h2>Why Choose Us</h2>
+            <p>Benefits of buying directly from our poultry farm</p>
+        </div>
+        <div class="features-container">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-egg"></i>
+                </div>
+                <h3>Healthy Birds</h3>
+                <p>We raise our chickens in clean, well-managed environments to ensure quality meat and eggs</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-dollar-sign"></i>
+                </div>
+                <h3>Affordable Prices</h3>
+                <p>Enjoy farm-fresh poultry products at fair prices without middlemen</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-seedling"></i>
+                </div>
+                <h3>Fresh & Natural</h3>
+                <p>All eggs and chickens are fresh, naturally raised, and delivered straight from our farm</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-truck"></i>
+                </div>
+                <h3>Fast Delivery</h3>
+                <p>We ensure prompt and safe delivery of poultry products to your doorstep</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories">
+        <div class="section-title">
+            <h2>Categories</h2>
+            <p>Explore our wide range of poultry products</p>
+        </div>
+        <div class="categories-container">
+            <div class="category-card ">
+                <div class="discount-tag">20% OFF</div>
+                <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=1350&q=80" alt="Layer Hens">
+                <div class="category-info">
+                    <h3>Layer Hens</h3>
+                    <p>Healthy laying hens for consistent fresh eggs</p>
+                    <a href="#" class="btn">Shop Now</a>
+                </div>
+            </div>
+            <div class="category-card slide-in">
+                <div class="discount-tag">15% OFF</div>
+                <img src="https://images.unsplash.com/photo-1582169296194-e4d644c48063?auto=format&fit=crop&w=1350&q=80" alt="Fresh Eggs">
+                <div class="category-info">
+                    <h3>Fresh Eggs</h3>
+                    <p>Farm-fresh eggs, collected daily</p>
+                    <a href="#" class="btn">Shop Now</a>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="discount-tag">25% OFF</div>
+                <img src="https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=1350&q=80" alt="Broiler Chickens">
+                <div class="category-info">
+                    <h3>Broiler Chickens</h3>
+                    <p>Quality broilers ready for processing or delivery</p>
+                    <a href="#" class="btn">Shop Now</a>
+                </div>
+            </div>
+            <div class="category-card slide-in">
+                <div class="discount-tag">10% OFF</div>
+                <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=1350&q=80" alt="Poultry Feed">
+                <div class="category-info">
+                    <h3>Poultry Feed</h3>
+                    <p>Nutritious feed mixes formulated for growth and laying</p>
+                    <a href="#" class="btn">Shop Now</a>
+                </div>
+            </div>
+            <div class="category-card slide-in">
+                <div class="discount-tag">18% OFF</div>
+                <img src="https://images.unsplash.com/photo-1563281577-a7be47e20db9?auto=format&fit=crop&w=1350&q=80" alt="Day-old Chicks">
+                <div class="category-info">
+                    <h3>Day-old Chicks</h3>
+                    <p>Healthy chicks sourced from vaccinated stock</p>
+                    <a href="#" class="btn">Shop Now</a>
+                </div>
+            </div>
+            <div class="category-card slide-in">
+                <div class="discount-tag">30% OFF</div>
+                <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1350&q=80" alt="Processed Poultry">
+                <div class="category-info">
+                    <h3>Processed Poultry</h3>
+                    <p>Cleanly processed chicken cuts for convenience</p>
+                    <a href="#" class="btn">Shop Now</a>
+                </div>
+            </div>
+            <div class="category-card slide-in">
+                <div class="discount-tag">Available</div>
+                <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1350&q=80" alt="Poultry Accessories">
+                <div class="category-info">
+                    <h3>Poultry Accessories</h3>
+                    <p>Coops, feeders, drinkers and other farm essentials</p>
+                    <a href="#" class="btn">Shop Now</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="section-title">
+            <h2>Featured Products</h2>
+            <p>Handpicked from local farms</p>
+        </div>
+        <div class="products-container">
+            <div class="product-card" data-id="2" data-name="Brown Eggs (Dozen)" data-price="120">
+                <img src="https://images.unsplash.com/photo-1582169296194-e4d644c48063?auto=format&fit=crop&w=1350&q=80" alt="Brown Eggs">
+                <div class="product-info">
+                    <h3>Brown Eggs (Dozen)</h3>
+                    <p>Farm-fresh brown eggs, 12 pieces</p>
+                    <div class="product-price">
+                        <span class="price">₦120</span>
+                        <span class="old-price">₦150</span>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card" data-id="4" data-name="Layer Hen" data-price="3500">
+                <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=1350&q=80" alt="Layer Hen">
+                <div class="product-info">
+                    <h3>Layer Hen</h3>
+                    <p>Healthy laying hen, 18-20 weeks old</p>
+                    <div class="product-price">
+                        <span class="price">₦3,500</span>
+                        <span class="old-price">₦4,000</span>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card" data-id="5" data-name="Broiler Chicken (Live)" data-price="2800">
+                <img src="https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=1350&q=80" alt="Broiler Chicken">
+                <div class="product-info">
+                    <h3>Broiler Chicken (Live)</h3>
+                    <p>Quality broiler, 2.5-3kg average weight</p>
+                    <div class="product-price">
+                        <span class="price">₦2,800</span>
+                        <span class="old-price">₦3,200</span>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card" data-id="6" data-name="Day-Old Chicks (25)" data-price="5000">
+                <img src="https://images.unsplash.com/photo-1563281577-a7be47e20db9?auto=format&fit=crop&w=1350&q=80" alt="Day-Old Chicks">
+                <div class="product-info">
+                    <h3>Day-Old Chicks (25)</h3>
+                    <p>Vaccinated day-old chicks, 25 pieces</p>
+                    <div class="product-price">
+                        <span class="price">₦5,000</span>
+                        <span class="old-price">₦6,000</span>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card" data-id="7" data-name="Chicken Breast (1kg)" data-price="1800">
+                <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1350&q=80" alt="Chicken Breast">
+                <div class="product-info">
+                    <h3>Chicken Breast (1kg)</h3>
+                    <p>Fresh boneless chicken breast, 1kg</p>
+                    <div class="product-price">
+                        <span class="price">₦1,800</span>
+                        <span class="old-price">₦2,200</span>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card" data-id="8" data-name="Layer Feed (25kg)" data-price="6500">
+                <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=1350&q=80" alt="Layer Feed">
+                <div class="product-info">
+                    <h3>Layer Feed (25kg)</h3>
+                    <p>Premium layer mash, 25kg bag</p>
+                    <div class="product-price">
+                        <span class="price">₦6,500</span>
+                        <span class="old-price">₦7,500</span>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Additional Product Cards -->
+            <div class="product-card" data-id="9" data-name="Whole Chicken (Dressed)" data-price="3200">
+                <img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=1350&q=80" alt="Whole Chicken">
+                <div class="product-info">
+                    <h3>Whole Chicken (Dressed)</h3>
+                    <p>Processed whole chicken, 2-2.5kg</p>
+                    <div class="product-price">
+                        <span class="price">₦3,200</span>
+                        <span class="old-price">₦3,800</span>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="10" data-name="Broiler Starter Feed (25kg)" data-price="7000">
+                <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1350&q=80" alt="Broiler Feed">
+                <div class="product-info">
+                    <h3>Broiler Starter Feed (25kg)</h3>
+                    <p>High protein starter feed, 25kg bag</p>
+                    <div class="product-price">
+                        <span class="price">₦7,000</span>
+                        <span class="old-price">₦8,000</span>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="11" data-name="Automatic Feeder" data-price="4500">
+                <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1350&q=80" alt="Automatic Feeder">
+                <div class="product-info">
+                    <h3>Automatic Feeder</h3>
+                    <p>Durable automatic poultry feeder</p>
+                    <div class="product-price">
+                        <span class="price">₦4,500</span>
+                        <span class="old-price">₦5,500</span>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card coming-soon">
+                <div class="coming-soon-content">
+                    <h3>Coming Soon</h3>
+                    <p>New farm-fresh product arriving soon</p>
+                    <button class="add-to-cart-btn" disabled>Added Soon</button>
+                </div>
+            </div>
+        </div>
+
+
+        </div>
+    </section>
+
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h2>Essential<span>Gift</span></h2>
+                <p>Connecting farmers directly with consumers for fresher produce and fairer prices.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Opposite Foodco, Akala Express, Ibadan</p>
+                <p><i class="fas fa-phone"></i> +234 901 594 6997</p>
+                <p><i class="fas fa-envelope"></i> essentialgift@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 EssentialGift Farms | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
